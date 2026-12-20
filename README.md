@@ -2,6 +2,12 @@
 
 > Hold left-click and scroll with your mouse wheel to smoothly extend text selection without moving your cursor.
 
+## Demo
+
+https://github.com/user-attachments/assets/a686d353-d2a6-4fff-a069-8495066156b2
+
+*Shown in action across Wikipedia, ChatGPT nested scroll panes, and RTL Arabic articles on X ([direct MP4 file](store/demo.mp4)).*
+
 Selecting long passages, logs, transcripts, or articles in a browser shouldn't require wrestling with edge auto-scroll or wiggling your mouse after every wheel tick. **ScrollSelect** makes scrolling part of the selection gesture — like holding a highlighter against a moving strip of paper.
 
 ## Highlights
