@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ScrollSelect</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="card">
+    <header class="header">
+      <div class="brand">
+        <img src="../icons/icon48.png" alt="" class="logo" width="28" height="28">
+        <div>
+          <h1>ScrollSelect</h1>
+          <p class="subtitle">Hold left-click + scroll to select</p>
+        </div>
+      </div>
+      <label class="switch" title="Enable or disable ScrollSelect globally">
+        <input type="checkbox" id="toggle-enabled" aria-label="Enable ScrollSelect globally" checked>
+        <span class="slider"></span>
+      </label>
+    </header>
+
+    <section class="section" id="site-section">
+      <div class="row">
+        <div class="row-text">
+          <div class="row-title">Active on this site</div>
+          <div class="row-desc" id="current-host">Checking current tab…</div>
+        </div>
+        <label class="switch small" title="Toggle ScrollSelect on current site">
+          <input type="checkbox" id="toggle-site" aria-label="Active on this site" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+      <div class="disabled-bar" id="disabled-bar" hidden>
+        <span id="disabled-count"></span>
+        <button type="button" class="link-btn" id="reset-disabled">Re-enable all</button>
+      </div>
+    </section>
+
+    <section class="section options">
+      <div class="row">
+        <div class="row-text">
+          <div class="row-title">Suppress accidental clicks</div>
+          <div class="row-desc">Prevent link clicks after scroll-selecting</div>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="toggle-suppress-click" aria-label="Suppress accidental clicks" checked>
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="row">
+        <div class="row-text">
+          <div class="row-title">Live selection counter</div>
+          <div class="row-desc">Show subtle word count pill while selecting</div>
+        </div>
+        <label class="switch small">
+          <input type="checkbox" id="toggle-indicator" aria-label="Show live selection counter">
+          <span class="slider"></span>
+        </label>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button type="button" id="open-playground" class="btn-primary">
+        Open Test Playground
+      </button>
+      <div class="meta-row">
+        <span>100% local · Zero tracking</span>
+        <span id="ext-version">v1.0.0</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
